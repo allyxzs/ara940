@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="450" viewBox="0 0 860 450">
+<rect width="100%" height="100%" fill="#2e5d3a"/>
+<text x="24" y="34" font-family="Georgia,serif" font-size="22" fill="#fdf6e3">ARA 940 · Pista dos Benchmarks Honestos</text>
+<text x="24" y="56" font-family="monospace" font-size="12" fill="#cfe3cf">80 itens · estratégias rotuladas, não são LLMs · bigode = IC95 (Wilson)</text>
+<rect x="12" y="70" width="836" height="292" fill="#b5523c"/>
+<rect x="770.0" y="70" width="10" height="12" fill="#fdf6e3"/>
+<rect x="770.0" y="82" width="10" height="12" fill="#222222"/>
+<rect x="770.0" y="94" width="10" height="12" fill="#fdf6e3"/>
+<rect x="770.0" y="106" width="10" height="12" fill="#222222"/>
+<rect x="770.0" y="118" width="10" height="12" fill="#fdf6e3"/>
+<rect x="770.0" y="130" width="10" height="12" fill="#222222"/>
+<rect x="770.0" y="142" width="10" height="12" fill="#fdf6e3"/>
+<rect x="770.0" y="154" width="10" height="12" fill="#222222"/>
+<rect x="770.0" y="166" width="10" height="12" fill="#fdf6e3"/>
+<rect x="770.0" y="178" width="10" height="12" fill="#222222"/>
+<rect x="770.0" y="190" width="10" height="12" fill="#fdf6e3"/>
+<rect x="770.0" y="202" width="10" height="12" fill="#222222"/>
+<rect x="770.0" y="214" width="10" height="12" fill="#fdf6e3"/>
+<rect x="770.0" y="226" width="10" height="12" fill="#222222"/>
+<rect x="770.0" y="238" width="10" height="12" fill="#fdf6e3"/>
+<rect x="770.0" y="250" width="10" height="12" fill="#222222"/>
+<rect x="770.0" y="262" width="10" height="12" fill="#fdf6e3"/>
+<rect x="770.0" y="274" width="10" height="12" fill="#222222"/>
+<rect x="770.0" y="286" width="10" height="12" fill="#fdf6e3"/>
+<rect x="770.0" y="298" width="10" height="12" fill="#222222"/>
+<rect x="770.0" y="310" width="10" height="12" fill="#fdf6e3"/>
+<rect x="770.0" y="322" width="10" height="12" fill="#222222"/>
+<rect x="770.0" y="334" width="10" height="12" fill="#fdf6e3"/>
+<rect x="770.0" y="346" width="10" height="12" fill="#222222"/>
+<rect x="770.0" y="358" width="10" height="12" fill="#fdf6e3"/>
+<text x="210.0" y="380" font-family="monospace" font-size="10" fill="#fdf6e3" text-anchor="middle">0%</text>
+<text x="350.0" y="380" font-family="monospace" font-size="10" fill="#fdf6e3" text-anchor="middle">25%</text>
+<text x="490.0" y="380" font-family="monospace" font-size="10" fill="#fdf6e3" text-anchor="middle">50%</text>
+<text x="630.0" y="380" font-family="monospace" font-size="10" fill="#fdf6e3" text-anchor="middle">75%</text>
+<text x="770.0" y="380" font-family="monospace" font-size="10" fill="#fdf6e3" text-anchor="middle">100%</text>
+<line x1="12" y1="120" x2="848" y2="120" stroke="#fdf6e3" stroke-width="2" stroke-dasharray="14 8"/>
+<text x="24" y="104" font-family="monospace" font-size="15" fill="#fdf6e3">1</text>
+<text x="48" y="96" font-family="Georgia,serif" font-size="13" fill="#fdf6e3">Regra Exata</text>
+<text x="48" y="112" font-family="monospace" font-size="10" fill="#f3d9c8">exata</text>
+<line x1="744.4" y1="98" x2="770.0" y2="98" stroke="#fdf6e3" stroke-width="3"/>
+<circle cx="770.0" cy="98" r="11" fill="#f4c542" stroke="#fdf6e3" stroke-width="2"/>
+<text x="770.0" y="102" font-family="monospace" font-size="11" fill="#222222" text-anchor="middle">1</text>
+<text x="786.0" y="102" font-family="monospace" font-size="11" fill="#fdf6e3">100.0%</text>
+<line x1="12" y1="166" x2="848" y2="166" stroke="#fdf6e3" stroke-width="2" stroke-dasharray="14 8"/>
+<text x="24" y="150" font-family="monospace" font-size="15" fill="#fdf6e3">2</text>
+<text x="48" y="142" font-family="Georgia,serif" font-size="13" fill="#fdf6e3">Heurística Enxuta</text>
+<text x="48" y="158" font-family="monospace" font-size="10" fill="#f3d9c8">heuristica</text>
+<line x1="578.8" y1="144" x2="681.7" y2="144" stroke="#fdf6e3" stroke-width="3"/>
+<circle cx="637.0" cy="144" r="11" fill="#c0c8ce" stroke="#fdf6e3" stroke-width="2"/>
+<text x="637.0" y="148" font-family="monospace" font-size="11" fill="#222222" text-anchor="middle">2</text>
+<text x="653.0" y="148" font-family="monospace" font-size="11" fill="#fdf6e3">76.2%</text>
+<line x1="12" y1="212" x2="848" y2="212" stroke="#fdf6e3" stroke-width="2" stroke-dasharray="14 8"/>
+<text x="24" y="196" font-family="monospace" font-size="15" fill="#fdf6e3">3</text>
+<text x="48" y="188" font-family="Georgia,serif" font-size="13" fill="#fdf6e3">Vitrine Seletiva</text>
+<text x="48" y="204" font-family="monospace" font-size="10" fill="#f3d9c8">heuristica</text>
+<line x1="578.8" y1="190" x2="681.7" y2="190" stroke="#fdf6e3" stroke-width="3"/>
+<circle cx="637.0" cy="190" r="11" fill="#cd7f32" stroke="#fdf6e3" stroke-width="2"/>
+<text x="637.0" y="194" font-family="monospace" font-size="11" fill="#222222" text-anchor="middle">3</text>
+<text x="653.0" y="194" font-family="monospace" font-size="11" fill="#fdf6e3">76.2%</text>
+<line x1="12" y1="258" x2="848" y2="258" stroke="#fdf6e3" stroke-width="2" stroke-dasharray="14 8"/>
+<text x="24" y="242" font-family="monospace" font-size="15" fill="#fdf6e3">4</text>
+<text x="48" y="234" font-family="Georgia,serif" font-size="13" fill="#fdf6e3">Memorizador do Gabarito</text>
+<text x="48" y="250" font-family="monospace" font-size="10" fill="#f3d9c8">memorizador</text>
+<line x1="484.7" y1="236" x2="602.2" y2="236" stroke="#fdf6e3" stroke-width="3"/>
+<circle cx="546.0" cy="236" r="11" fill="#3e7cb1" stroke="#fdf6e3" stroke-width="2"/>
+<text x="546.0" y="240" font-family="monospace" font-size="11" fill="#222222" text-anchor="middle">4</text>
+<text x="562.0" y="240" font-family="monospace" font-size="11" fill="#fdf6e3">60.0%</text>
+<line x1="12" y1="304" x2="848" y2="304" stroke="#fdf6e3" stroke-width="2" stroke-dasharray="14 8"/>
+<text x="24" y="288" font-family="monospace" font-size="15" fill="#fdf6e3">5</text>
+<text x="48" y="280" font-family="Georgia,serif" font-size="13" fill="#fdf6e3">Chute Frequente</text>
+<text x="48" y="296" font-family="monospace" font-size="10" fill="#f3d9c8">chute</text>
+<line x1="270.0" y1="282" x2="362.7" y2="282" stroke="#fdf6e3" stroke-width="3"/>
+<circle cx="308.0" cy="282" r="11" fill="#7d5ba6" stroke="#fdf6e3" stroke-width="2"/>
+<text x="308.0" y="286" font-family="monospace" font-size="11" fill="#222222" text-anchor="middle">5</text>
+<text x="324.0" y="286" font-family="monospace" font-size="11" fill="#fdf6e3">17.5%</text>
+<line x1="12" y1="350" x2="848" y2="350" stroke="#fdf6e3" stroke-width="2" stroke-dasharray="14 8"/>
+<text x="24" y="334" font-family="monospace" font-size="15" fill="#fdf6e3">6</text>
+<text x="48" y="326" font-family="Georgia,serif" font-size="13" fill="#fdf6e3">Aproximadora Veloz</text>
+<text x="48" y="342" font-family="monospace" font-size="10" fill="#f3d9c8">aproximada</text>
+<line x1="234.1" y1="328" x2="305.1" y2="328" stroke="#fdf6e3" stroke-width="3"/>
+<circle cx="259.0" cy="328" r="11" fill="#4e9a51" stroke="#fdf6e3" stroke-width="2"/>
+<text x="259.0" y="332" font-family="monospace" font-size="11" fill="#222222" text-anchor="middle">6</text>
+<text x="275.0" y="332" font-family="monospace" font-size="11" fill="#fdf6e3">8.8%</text>
+<rect x="280" y="398" width="96" height="34" fill="#e8ddc8" stroke="#8a7a5a"/>
+<text x="328" y="418" font-family="Georgia,serif" font-size="16" fill="#5a4a2a" text-anchor="middle">2</text>
+<text x="328" y="392" font-family="monospace" font-size="10" fill="#fdf6e3" text-anchor="middle">Heurística Enxuta</text>
+<rect x="384" y="408" width="96" height="24" fill="#e8ddc8" stroke="#8a7a5a"/>
+<text x="432" y="428" font-family="Georgia,serif" font-size="16" fill="#5a4a2a" text-anchor="middle">1</text>
+<text x="432" y="402" font-family="monospace" font-size="10" fill="#fdf6e3" text-anchor="middle">Regra Exata</text>
+<rect x="488" y="416" width="96" height="16" fill="#e8ddc8" stroke="#8a7a5a"/>
+<text x="536" y="436" font-family="Georgia,serif" font-size="16" fill="#5a4a2a" text-anchor="middle">3</text>
+<text x="536" y="410" font-family="monospace" font-size="10" fill="#fdf6e3" text-anchor="middle">Vitrine Seletiva</text>
+</svg>
