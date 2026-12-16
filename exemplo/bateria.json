@@ -1,0 +1,13 @@
+{
+  "titulo": "Bateria de exemplo — quem aguenta a reserva?",
+  "semente": 940,
+  "itens_por_categoria": 20,
+  "modelos": [
+    {"nome": "Regra Exata", "estrategia": "exata", "latencia_base_ms": 12, "custo_por_item": 0.004},
+    {"nome": "Heurística Enxuta", "estrategia": "heuristica", "latencia_base_ms": 5, "custo_por_item": 0.001},
+    {"nome": "Aproximadora Veloz", "estrategia": "aproximada", "latencia_base_ms": 2, "custo_por_item": 0.0005},
+    {"nome": "Memorizador do Gabarito", "estrategia": "memorizador", "latencia_base_ms": 3, "custo_por_item": 0.001},
+    {"nome": "Vitrine Seletiva", "estrategia": "heuristica", "latencia_base_ms": 6, "custo_por_item": 0.001, "relata_apenas": ["texto", "extracao"]},
+    {"nome": "Chute Frequente", "estrategia": "chute", "latencia_base_ms": 1, "custo_por_item": 0.0002}
+  ]
+}
